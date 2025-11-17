@@ -1,0 +1,312 @@
+<!DOCTYPE html>
+<html lang="lv">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Dragons Den - Izglītojošas Izklaides Spēles</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <!-- Dark Mode Toggle -->
+    <button id="darkModeToggle" class="dark-mode-toggle">🌙</button>
+
+    <!-- Header -->
+    <header>
+        <div class="container">
+            <h1 class="logo">🐉 Dragons Den</h1>
+            <nav>
+                <div class="hamburger" id="hamburger">
+                    <span></span>
+                    <span></span>
+                    <span></span>
+                </div>
+                <ul class="nav-menu" id="navMenu">
+                    <li><a href="#home">Sākums</a></li>
+                    <li><a href="#research">Izpēte</a></li>
+                    <li class="dropdown">
+                        <a href="#concept">Koncepcija</a>
+                        <ul class="dropdown-menu">
+                            <li><a href="#problem">Problēma</a></li>
+                            <li><a href="#features">Funkcijas</a></li>
+                            <li><a href="#users">Lietotāji</a></li>
+                        </ul>
+                    </li>
+                    <li><a href="#conclusions">Secinājumi</a></li>
+                    <li><a href="#dashboard">Dashboard</a></li>
+                    <li><a href="#contact">Kontakti</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <!-- Main Content -->
+    <main class="container">
+        <!-- Hero Section -->
+        <section id="home" class="hero">
+            <h1>Izglītojošas Izklaides Spēles Mājaslapa</h1>
+            <h2>RĪGAS VALSTS TEHNIKUMS - DATORIKAS NODAĻA</h2>
+            <p class="subtitle">Izglītības programma: Programmēšanas tehniķis</p>
+            <div class="author-info">
+                <p><strong>Audzēknis:</strong> Š. Tērmane</p>
+                <p><strong>Gads:</strong> 2025</p>
+            </div>
+            <img src="https://via.placeholder.com/800x400/9b59b6/ffffff?text=Izglītojošas+Spēles" alt="Spēļu Platforma" class="hero-image">
+        </section>
+
+        <!-- Table of Contents -->
+        <section class="toc-section">
+            <h2>📋 Satura rādītājs</h2>
+            <ol class="toc-list">
+                <li><a href="#research">Līdzīgu risinājumu izpēte</a>
+                    <ol>
+                        <li><a href="#scratch">Scratch</a></li>
+                        <li><a href="#makecode">Microsoft MakeCode</a></li>
+                        <li><a href="#tynker">Tynker</a></li>
+                    </ol>
+                </li>
+                <li><a href="#concept">Sistēmas koncepcijas izstrāde</a></li>
+                <li><a href="#functionality">Sistēmas galveno funkcionalitāšu apraksts</a></li>
+                <li><a href="#task">Uzdevuma nostādne</a></li>
+                <li><a href="#conclusions">Secinājumi</a></li>
+            </ol>
+        </section>
+
+        <!-- Research Section -->
+        <section id="research" class="content-section">
+            <h2>1. Līdzīgu risinājumu izpēte</h2>
+            
+            <div class="platform-cards" id="cardsContainer">
+                <!-- Platform cards will be here -->
+            </div>
+        </section>
+
+        <!-- Concept Section -->
+        <section id="concept" class="content-section">
+            <h2>2. Sistēmas koncepcijas izstrāde</h2>
+            
+            <div class="concept-box" id="problem">
+                <h3>2.1. Risināmā problēma</h3>
+                <p>Mūsdienu izglītības rīki bieži ir pārāk sarežģīti bērniem vai trūkst motivējošu elementu un skolotāju rīku. Izglītojošas izklaides spēles mājaslapa risina šīs vajadzības, piedāvājot praktiskus risinājumus:</p>
+                <ul>
+                    <li><strong>Kopīgu projektu veidošana:</strong> lietotāji (skolēni) var sadarbībā veidot un rediģēt spēļu projektus</li>
+                    <li><strong>Veidnes un ātrā sāknēšana:</strong> 8–12 "quick-start" mācību projekti</li>
+                    <li><strong>AI palīgs:</strong> ierosina nākamos uzdevumus un palīdz ģenerēt vienkāršus bloku risinājumus</li>
+                    <li><strong>Publiskā un privātā galerija:</strong> iespēja dalīties ar darbiem publiski vai iekšēji</li>
+                </ul>
+            </div>
+
+            <div class="concept-box" id="features">
+                <h3>2.2. Galvenās funkcionalitātes</h3>
+                <div class="features-grid">
+                    <div class="feature-item">
+                        <span class="feature-icon">🤝</span>
+                        <h4>Kopīgu projektu veidošana</h4>
+                        <p>Tiešsaistes sadarbība un rediģēšana</p>
+                    </div>
+                    <div class="feature-item">
+                        <span class="feature-icon">🎨</span>
+                        <h4>Publiskā galerija</h4>
+                        <p>Dalīšanās un projektu prezentācija</p>
+                    </div>
+                    <div class="feature-item">
+                        <span class="feature-icon">📚</span>
+                        <h4>Mācību veidnes</h4>
+                        <p>8-12 "quick-start" projekti</p>
+                    </div>
+                    <div class="feature-item">
+                        <span class="feature-icon">🤖</span>
+                        <h4>AI palīgs</h4>
+                        <p>Uzdevumu ieteikumi un palīdzība</p>
+                    </div>
+                    <div class="feature-item">
+                        <span class="feature-icon">👨‍🏫</span>
+                        <h4>Skolotāja modulis</h4>
+                        <p>Skolēnu darbu pārskati</p>
+                    </div>
+                    <div class="feature-item">
+                        <span class="feature-icon">🔒</span>
+                        <h4>Drošība</h4>
+                        <p>Vecāku piekrišanas sistēma</p>
+                    </div>
+                </div>
+            </div>
+
+            <div class="concept-box" id="users">
+                <h3>2.3. Lietotāju grupas</h3>
+                <div class="user-groups">
+                    <div class="user-group">
+                        <h4>👥 Apmeklētāji</h4>
+                        <ul>
+                            <li>Aplūkot publiskās galerijas projektus</li>
+                            <li>Skatīt lietotāju profilus</li>
+                            <li>Reģistrēties sistēmā</li>
+                        </ul>
+                    </div>
+                    <div class="user-group">
+                        <h4>🎓 Reģistrētie lietotāji</h4>
+                        <ul>
+                            <li>Izveidot un rediģēt spēles</li>
+                            <li>Sadarboties kopīgos projektos</li>
+                            <li>Publicēt un komentēt projektus</li>
+                            <li>Izmantot AI palīgu</li>
+                        </ul>
+                    </div>
+                    <div class="user-group">
+                        <h4>⚙️ Administratori</h4>
+                        <ul>
+                            <li>Pārvaldīt lietotāju kontus</li>
+                            <li>Moderēt saturu</li>
+                            <li>Uzraudzīt sistēmas drošību</li>
+                            <li>Pārvaldīt premium funkcijas</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Task Section -->
+        <section id="task" class="content-section">
+            <h2>4. Uzdevuma nostādne</h2>
+            <div class="task-box">
+                <p>Izstrādāt objektorientētu konceptuālo datu modeli tīmekļa platformai "Izglītojošas izklaides spēles mājaslapa", kas nodrošina lietotāju profilus, kopīgu projektu veidošanu un versēšanu, publisku un privātu galeriju, veidnes un AI atbalstu.</p>
+                
+                <h3>4.1. Galvenās sistēmas klases</h3>
+                <div class="classes-grid">
+                    <div class="class-item">User</div>
+                    <div class="class-item">Student</div>
+                    <div class="class-item">Teacher</div>
+                    <div class="class-item">Admin</div>
+                    <div class="class-item">Project</div>
+                    <div class="class-item">ProjectVersion</div>
+                    <div class="class-item">Comment</div>
+                    <div class="class-item">Template</div>
+                    <div class="class-item">Gallery</div>
+                    <div class="class-item">AIHelper</div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Conclusions Section -->
+        <section id="conclusions" class="content-section">
+            <h2>5. Secinājumi</h2>
+            <div class="conclusions-box">
+                <p>Scratch, Microsoft MakeCode un Tynker aizsedz atšķirīgas vajadzības izglītojošajā bloku programmēšanā, un no katra ir vērts ņemt konkrētas idejas:</p>
+                
+                <div class="conclusion-points">
+                    <div class="conclusion-point">
+                        <h4>💡 Scratch</h4>
+                        <p>Zems ieejas slieksnis, liela kopiena un publiska galerija — īsts instruments ātrai lietotāju piesaistei un radošai dalīšanai.</p>
+                    </div>
+                    <div class="conclusion-point">
+                        <h4>💡 MakeCode</h4>
+                        <p>Skaidra pāreja no bloku uz tekstu (JavaScript/Python) un ierīču atbalsts — labs ceļš pusaudžiem, kas grib padziļināt zināšanas.</p>
+                    </div>
+                    <div class="conclusion-point">
+                        <h4>💡 Tynker</h4>
+                        <p>Veiksmīgs skolu rīku un monetizācijas modelis — strukturēti kursi, klašu pārvaldība un atskaites.</p>
+                    </div>
+                </div>
+
+                <div class="recommendation">
+                    <h4>🎯 Ieteikums Dragons Den platformai:</h4>
+                    <p>MVP fokusā liec Scratch-tipa galeriju, 8–12 "quick-start" veidnes un vienkāršu skolotāja moduļu trial versiju. Plāno nākamajās fāzēs "blocks→text" pāreju kā MakeCode un skolu/premium funkcijas pēc Tynker parauga. Moderāciju un privātuma plūsmas iekļauj no sākuma, un arhitektūru veido modulāru.</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- Dashboard Section -->
+        <section id="dashboard" class="content-section">
+            <h2>📊 Ziņu Dashboard</h2>
+            
+            <div class="dashboard-container">
+                <div class="dashboard-controls">
+                    <div class="search-bar">
+                        <input type="text" id="newsSearchInput" placeholder="Meklēt ziņas... (piem., technology, sports)" class="search-input">
+                        <button id="searchNewsBtn" class="create-btn">🔍 Meklēt</button>
+                    </div>
+                    
+                    <div class="search-history">
+                        <h4>📝 Meklēšanas vēsture:</h4>
+                        <div id="historyList" class="history-items">
+                            <!-- History items will appear here -->
+                        </div>
+                    </div>
+                </div>
+
+                <div class="loading-indicator" id="loadingIndicator" style="display: none;">
+                    <div class="spinner"></div>
+                    <p>Ielādē ziņas...</p>
+                </div>
+
+                <div class="error-message-box" id="errorBox" style="display: none;">
+                    <span class="error-icon">⚠️</span>
+                    <p id="errorText"></p>
+                </div>
+
+                <div class="news-grid" id="newsGrid">
+                    <!-- News cards will be dynamically generated here -->
+                </div>
+            </div>
+        </section>
+
+        <!-- Contact Form Section -->
+        <section id="contact" class="contact-section">
+            <h2>📧 Sazinieties ar mums</h2>
+            <form id="contactForm" class="contact-form">
+                <div class="form-group">
+                    <label for="name">Vārds:</label>
+                    <input type="text" id="name" name="name" required>
+                    <span class="error-message" id="nameError"></span>
+                </div>
+                <div class="form-group">
+                    <label for="email">E-pasts:</label>
+                    <input type="email" id="email" name="email" required>
+                    <span class="error-message" id="emailError"></span>
+                </div>
+                <div class="form-group">
+                    <label for="message">Ziņojums:</label>
+                    <textarea id="message" name="message" rows="5" required></textarea>
+                    <span class="error-message" id="messageError"></span>
+                </div>
+                <button type="submit" class="submit-btn">Nosūtīt</button>
+                <div class="success-message" id="successMessage"></div>
+            </form>
+        </section>
+    </main>
+
+    <!-- Aside -->
+    <aside class="sidebar">
+        <h3>📚 Saistītie materiāli</h3>
+        <ul>
+            <li><a href="#scratch">Scratch platforma</a></li>
+            <li><a href="#makecode">Microsoft MakeCode</a></li>
+            <li><a href="#tynker">Tynker izglītība</a></li>
+            <li><a href="#research">Pētniecības rezultāti</a></li>
+        </ul>
+    </aside>
+
+    <!-- Footer -->
+    <footer>
+        <div class="container">
+            <p>&copy; 2025 Rīgas Valsts Tehnikums. Š. Tērmane - Programmēšanas tehniķis</p>
+            <div class="social-links">
+                <a href="#research" aria-label="Research">� Pētījums</a>
+                <a href="#concept" aria-label="Concept">� Koncepcija</a>
+                <a href="#conclusions" aria-label="Conclusions">� Secinājumi</a>
+                <a href="#contact" aria-label="Contact">� Kontakti</a>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Modal for Platform Details -->
+    <div id="modal" class="modal">
+        <div class="modal-content">
+            <span class="close">&times;</span>
+            <h2 id="modalTitle"></h2>
+            <div id="modalContent"></div>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
