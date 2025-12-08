@@ -48,6 +48,7 @@ const platforms = [
 document.addEventListener('DOMContentLoaded', () => {
     initializeEventListeners();
     renderPlatformCards();
+    initializeSidebar();
 });
 
 // ===== Event Listeners =====
@@ -74,7 +75,9 @@ function initializeEventListeners() {
 
     // Contact form validation
     const contactForm = document.getElementById('contactForm');
-    contactForm.addEventListener('submit', handleContactFormSubmit);
+    if (contactForm) {
+        contactForm.addEventListener('submit', handleContactFormSubmit);
+    }
 
     // Modal close button
     const modal = document.getElementById('modal');
@@ -179,28 +182,34 @@ function handleContactFormSubmit(e) {
     const name = document.getElementById('name');
     const email = document.getElementById('email');
     const message = document.getElementById('message');
+    const subject = document.getElementById('subject');
 
     const nameError = document.getElementById('nameError');
     const emailError = document.getElementById('emailError');
     const messageError = document.getElementById('messageError');
+    const subjectError = document.getElementById('subjectError');
     const successMessage = document.getElementById('successMessage');
 
     // Clear previous errors
-    nameError.textContent = '';
-    emailError.textContent = '';
-    messageError.textContent = '';
-    successMessage.textContent = '';
-    successMessage.classList.remove('show');
+    if (nameError) nameError.textContent = '';
+    if (emailError) emailError.textContent = '';
+    if (messageError) messageError.textContent = '';
+    if (subjectError) subjectError.textContent = '';
+    if (successMessage) {
+        successMessage.textContent = '';
+        successMessage.classList.remove('show');
+    }
 
     name.classList.remove('error');
     email.classList.remove('error');
     message.classList.remove('error');
+    if (subject) subject.classList.remove('error');
 
     let isValid = true;
 
     // Validate name
     if (name.value.trim() === '') {
-        nameError.textContent = 'Vārds ir obligāts!';
+        if (nameError) nameError.textContent = 'Vārds ir obligāts!';
         name.classList.add('error');
         isValid = false;
     }
@@ -208,24 +217,31 @@ function handleContactFormSubmit(e) {
     // Validate email
     const emailRegex = /^[^\s@]+@[^\s@]+\.[^\s@]+$/;
     if (email.value.trim() === '') {
-        emailError.textContent = 'E-pasts ir obligāts!';
+        if (emailError) emailError.textContent = 'E-pasts ir obligāts!';
         email.classList.add('error');
         isValid = false;
     } else if (!emailRegex.test(email.value.trim())) {
-        emailError.textContent = 'E-pasta adrese nav derīga!';
+        if (emailError) emailError.textContent = 'E-pasta adrese nav derīga!';
         email.classList.add('error');
+        isValid = false;
+    }
+
+    // Validate subject (if exists on contact page)
+    if (subject && subject.value.trim() === '') {
+        if (subjectError) subjectError.textContent = 'Temats ir obligāts!';
+        subject.classList.add('error');
         isValid = false;
     }
 
     // Validate message
     if (message.value.trim() === '') {
-        messageError.textContent = 'Ziņojums ir obligāts!';
+        if (messageError) messageError.textContent = 'Ziņojums ir obligāts!';
         message.classList.add('error');
         isValid = false;
     }
 
     // If valid, show success message
-    if (isValid) {
+    if (isValid && successMessage) {
         successMessage.textContent = '✓ Paldies! Jūsu ziņojums ir veiksmīgi nosūtīts.';
         successMessage.classList.add('show');
 
@@ -435,4 +451,57 @@ if (document.readyState === 'loading') {
     document.addEventListener('DOMContentLoaded', initializeDashboard);
 } else {
     initializeDashboard();
+}
+
+// ===== Sidebar Toggle =====
+function initializeSidebar() {
+    const sidebar = document.getElementById('dashboardSidebar');
+    const sidebarToggle = document.getElementById('sidebarToggle');
+    const sidebarOpenBtn = document.getElementById('sidebarOpenBtn');
+    const mainContent = document.querySelector('.main-with-sidebar');
+
+    if (!sidebar || !sidebarToggle || !sidebarOpenBtn) return;
+
+    // Start with sidebar closed
+    sidebar.classList.add('closed');
+    sidebarOpenBtn.classList.add('show');
+    if (mainContent) {
+        mainContent.style.marginRight = '0';
+        mainContent.classList.remove('main-with-sidebar');
+    }
+
+    // Close sidebar
+    sidebarToggle.addEventListener('click', () => {
+        sidebar.classList.add('closed');
+        sidebarOpenBtn.classList.add('show');
+        if (mainContent) {
+            mainContent.style.marginRight = '0';
+            mainContent.classList.remove('main-with-sidebar');
+        }
+    });
+
+    // Open sidebar
+    sidebarOpenBtn.addEventListener('click', () => {
+        sidebar.classList.remove('closed');
+        sidebarOpenBtn.classList.remove('show');
+        if (mainContent) {
+            mainContent.classList.add('main-with-sidebar');
+            if (window.innerWidth > 1200) {
+                mainContent.style.marginRight = window.innerWidth > 1400 ? '420px' : '370px';
+            }
+        }
+    });
+
+    // Handle window resize
+    window.addEventListener('resize', () => {
+        if (window.innerWidth <= 1200) {
+            if (mainContent) {
+                mainContent.style.marginRight = '0';
+            }
+        } else if (!sidebar.classList.contains('closed')) {
+            if (mainContent) {
+                mainContent.style.marginRight = window.innerWidth > 1400 ? '420px' : '370px';
+            }
+        }
+    });
 }

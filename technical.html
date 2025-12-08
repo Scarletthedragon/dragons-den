@@ -1,0 +1,482 @@
+<!DOCTYPE html>
+<html lang="lv">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Tehniskā informācija - Dragons Den</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <!-- Dark Mode Toggle -->
+    <button id="darkModeToggle" class="dark-mode-toggle">🌙</button>
+
+    <!-- Header -->
+    <header>
+        <div class="container">
+            <h1 class="logo">🐉 Dragons Den</h1>
+            <nav>
+                <div class="hamburger" id="hamburger">
+                    <span></span>
+                    <span></span>
+                    <span></span>
+                </div>
+                <ul class="nav-menu" id="navMenu">
+                    <li><a href="index.html">Sākums</a></li>
+                    <li><a href="about.html">Par mums</a></li>
+                    <li><a href="technical.html">Tehniskie dati</a></li>
+                    <li><a href="contact.html">Kontakti</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <!-- Main Content -->
+    <main class="container">
+        <!-- Hero Section -->
+        <section class="hero">
+            <h1>💻 Tehniskā dokumentācija</h1>
+            <h2>Dragons Den - Tehniskie risinājumi</h2>
+            <p class="subtitle">Detalizēta informācija par izmantotajām tehnoloģijām un arhitektūru</p>
+        </section>
+
+        <!-- Research Section -->
+        <section class="content-section">
+            <h2>📊 Līdzīgu risinājumu izpēte</h2>
+            
+            <div class="platform-cards" id="cardsContainer">
+                <!-- Platform cards will be dynamically generated here -->
+            </div>
+        </section>
+
+        <!-- Concept Section -->
+        <section class="content-section">
+            <h2>💡 Sistēmas koncepcijas izstrāde</h2>
+            
+            <div class="concept-box">
+                <h3>Risināmā problēma</h3>
+                <p>Mūsdienu izglītības rīki bieži ir pārāk sarežģīti bērniem vai trūkst motivējošu elementu un skolotāju rīku. Izglītojošas izklaides spēles mājaslapa risina šīs vajadzības, piedāvājot praktiskus risinājumus:</p>
+                <ul>
+                    <li><strong>Kopīgu projektu veidošana:</strong> lietotāji (skolēni) var sadarbībā veidot un rediģēt spēļu projektus</li>
+                    <li><strong>Veidnes un ātrā sāknēšana:</strong> 8–12 "quick-start" mācību projekti</li>
+                    <li><strong>AI palīgs:</strong> ierosina nākamos uzdevumus un palīdz ģenerēt vienkāršus bloku risinājumus</li>
+                    <li><strong>Publiskā un privātā galerija:</strong> iespēja dalīties ar darbiem publiski vai iekšēji</li>
+                </ul>
+            </div>
+
+            <div class="concept-box">
+                <h3>Galvenās funkcionalitātes</h3>
+                <div class="features-grid">
+                    <div class="feature-item">
+                        <span class="feature-icon">🤝</span>
+                        <h4>Kopīgu projektu veidošana</h4>
+                        <p>Tiešsaistes sadarbība un rediģēšana</p>
+                    </div>
+                    <div class="feature-item">
+                        <span class="feature-icon">🎨</span>
+                        <h4>Publiskā galerija</h4>
+                        <p>Dalīšanās un projektu prezentācija</p>
+                    </div>
+                    <div class="feature-item">
+                        <span class="feature-icon">📚</span>
+                        <h4>Mācību veidnes</h4>
+                        <p>8-12 "quick-start" projekti</p>
+                    </div>
+                    <div class="feature-item">
+                        <span class="feature-icon">🤖</span>
+                        <h4>AI palīgs</h4>
+                        <p>Uzdevumu ieteikumi un palīdzība</p>
+                    </div>
+                    <div class="feature-item">
+                        <span class="feature-icon">👨‍🏫</span>
+                        <h4>Skolotāja modulis</h4>
+                        <p>Skolēnu darbu pārskati</p>
+                    </div>
+                    <div class="feature-item">
+                        <span class="feature-icon">🔒</span>
+                        <h4>Drošība</h4>
+                        <p>Vecāku piekrišanas sistēma</p>
+                    </div>
+                </div>
+            </div>
+
+            <div class="concept-box">
+                <h3>Lietotāju grupas</h3>
+                <div class="user-groups">
+                    <div class="user-group">
+                        <h4>👥 Apmeklētāji</h4>
+                        <ul>
+                            <li>Aplūkot publiskās galerijas projektus</li>
+                            <li>Skatīt lietotāju profilus</li>
+                            <li>Reģistrēties sistēmā</li>
+                        </ul>
+                    </div>
+                    <div class="user-group">
+                        <h4>🎓 Reģistrētie lietotāji</h4>
+                        <ul>
+                            <li>Izveidot un rediģēt spēles</li>
+                            <li>Sadarboties kopīgos projektos</li>
+                            <li>Publicēt un komentēt projektus</li>
+                            <li>Izmantot AI palīgu</li>
+                        </ul>
+                    </div>
+                    <div class="user-group">
+                        <h4>⚙️ Administratori</h4>
+                        <ul>
+                            <li>Pārvaldīt lietotāju kontus</li>
+                            <li>Moderēt saturu</li>
+                            <li>Uzraudzīt sistēmas drošību</li>
+                            <li>Pārvaldīt premium funkcijas</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+
+            <div class="concept-box">
+                <h3>Galvenās sistēmas klases</h3>
+                <div class="classes-grid">
+                    <div class="class-item">User</div>
+                    <div class="class-item">Student</div>
+                    <div class="class-item">Teacher</div>
+                    <div class="class-item">Admin</div>
+                    <div class="class-item">Project</div>
+                    <div class="class-item">ProjectVersion</div>
+                    <div class="class-item">Comment</div>
+                    <div class="class-item">Template</div>
+                    <div class="class-item">Gallery</div>
+                    <div class="class-item">AIHelper</div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Conclusions Section -->
+        <section class="content-section">
+            <h2>📝 Secinājumi</h2>
+            <div class="conclusions-box">
+                <p>Scratch, Microsoft MakeCode un Tynker aizsedz atšķirīgas vajadzības izglītojošajā bloku programmēšanā, un no katra ir vērts ņemt konkrētas idejas:</p>
+                
+                <div class="conclusion-points">
+                    <div class="conclusion-point">
+                        <h4>💡 Scratch</h4>
+                        <p>Zems ieejas slieksnis, liela kopiena un publiska galerija — īsts instruments ātrai lietotāju piesaistei un radošai dalīšanai.</p>
+                    </div>
+                    <div class="conclusion-point">
+                        <h4>💡 MakeCode</h4>
+                        <p>Skaidra pāreja no bloku uz tekstu (JavaScript/Python) un ierīču atbalsts — labs ceļš pusaudžiem, kas grib padziļināt zināšanas.</p>
+                    </div>
+                    <div class="conclusion-point">
+                        <h4>💡 Tynker</h4>
+                        <p>Veiksmīgs skolu rīku un monetizācijas modelis — strukturēti kursi, klašu pārvaldība un atskaites.</p>
+                    </div>
+                </div>
+
+                <div class="recommendation">
+                    <h4>🎯 Ieteikums Dragons Den platformai:</h4>
+                    <p>MVP fokusā liec Scratch-tipa galeriju, 8–12 "quick-start" veidnes un vienkāršu skolotāja moduļu trial versiju. Plāno nākamajās fāzēs "blocks→text" pāreju kā MakeCode un skolu/premium funkcijas pēc Tynker parauga. Moderāciju un privātuma plūsmas iekļauj no sākuma, un arhitektūru veido modulāru.</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- Technical Stack -->
+        <section class="content-section">
+            <h2>🛠️ Tehnoloģiju steks</h2>
+            
+            <div class="concept-box">
+                <h3>Frontend tehnoloģijas</h3>
+                <div class="features-grid">
+                    <div class="feature-item">
+                        <span class="feature-icon">📄</span>
+                        <h4>HTML5</h4>
+                        <p>Semantiska struktūra: header, nav, main, aside, footer, section, article</p>
+                    </div>
+                    <div class="feature-item">
+                        <span class="feature-icon">🎨</span>
+                        <h4>CSS3</h4>
+                        <p>CSS Variables, Flexbox, Grid, Animations, Gradients, Media Queries</p>
+                    </div>
+                    <div class="feature-item">
+                        <span class="feature-icon">⚡</span>
+                        <h4>JavaScript ES6+</h4>
+                        <p>async/await, fetch API, localStorage, DOM manipulation, Event handling</p>
+                    </div>
+                </div>
+            </div>
+
+            <div class="concept-box">
+                <h3>API integrācijas</h3>
+                <ul>
+                    <li><strong>NewsAPI v2:</strong> Reāllaika ziņu meklēšana un attēlošana</li>
+                    <li><strong>Endpoint:</strong> https://newsapi.org/v2/everything</li>
+                    <li><strong>Funkcionalitāte:</strong> Meklēšana pēc atslēgvārdiem, rezultātu filtrēšana, paginācija</li>
+                    <li><strong>Error handling:</strong> HTTP statusa pārbaude, lietotājam draudzīgi kļūdu ziņojumi</li>
+                </ul>
+            </div>
+
+            <div class="concept-box">
+                <h3>Versiju kontrole un publicēšana</h3>
+                <ul>
+                    <li><strong>Git:</strong> Lokālā versiju kontrole ar commit vēsturi</li>
+                    <li><strong>GitHub:</strong> Attālinātais repozitorijs (Scarletthedragon/dragons-den)</li>
+                    <li><strong>GitHub Pages:</strong> Bezmaksas web hosting static saturam</li>
+                    <li><strong>Deployment:</strong> Automātiska publicēšana no main branch</li>
+                </ul>
+            </div>
+        </section>
+
+        <!-- CSS Architecture -->
+        <section class="content-section">
+            <h2>🎨 CSS arhitektūra</h2>
+            
+            <div class="concept-box">
+                <h3>CSS Variables (Custom Properties)</h3>
+                <ul>
+                    <li><strong>--primary-color:</strong> #9b59b6 (Violets)</li>
+                    <li><strong>--secondary-color:</strong> #e74c3c (Sarkans)</li>
+                    <li><strong>--tertiary-color:</strong> #3498db (Zils)</li>
+                    <li><strong>--rainbow-gradient:</strong> 5-krāsu gradients ar hue-rotate animāciju</li>
+                    <li><strong>--purple-gradient:</strong> 3-krāsu violetais gradients</li>
+                </ul>
+            </div>
+
+            <div class="concept-box">
+                <h3>Animācijas un efekti</h3>
+                <div class="features-grid">
+                    <div class="feature-item">
+                        <span class="feature-icon">✨</span>
+                        <h4>fadeInUp</h4>
+                        <p>Kartes parādās ar slīdēšanas efektu no apakšas</p>
+                    </div>
+                    <div class="feature-item">
+                        <span class="feature-icon">🌈</span>
+                        <h4>rainbowShift</h4>
+                        <p>Header krāsu hue rotācija 10s ciklā</p>
+                    </div>
+                    <div class="feature-item">
+                        <span class="feature-icon">💫</span>
+                        <h4>glow</h4>
+                        <p>Logo text-shadow pulsēšana</p>
+                    </div>
+                    <div class="feature-item">
+                        <span class="feature-icon">🔄</span>
+                        <h4>spin</h4>
+                        <p>Loading spinner 360° rotācija</p>
+                    </div>
+                    <div class="feature-item">
+                        <span class="feature-icon">📳</span>
+                        <h4>shake</h4>
+                        <p>Kļūdu ziņojumu trīcēšanas efekts</p>
+                    </div>
+                    <div class="feature-item">
+                        <span class="feature-icon">📊</span>
+                        <h4>slideDown</h4>
+                        <p>Success ziņojumu parādīšanās no augšas</p>
+                    </div>
+                </div>
+            </div>
+
+            <div class="concept-box">
+                <h3>Responsive Design stratēģija</h3>
+                <ul>
+                    <li><strong>Mobile First:</strong> Bāzes stili mobilajām ierīcēm</li>
+                    <li><strong>Breakpoint @768px:</strong> Tablet un mazāki laptop ekrāni</li>
+                    <li><strong>Breakpoint @480px:</strong> Mazāki viedtālruņi</li>
+                    <li><strong>Flexbox & Grid:</strong> Elastīgs layout visiem ekrāniem</li>
+                    <li><strong>Hamburger menu:</strong> Mobilā navigācija ar JavaScript toggle</li>
+                </ul>
+            </div>
+        </section>
+
+        <!-- JavaScript Architecture -->
+        <section class="content-section">
+            <h2>⚙️ JavaScript arhitektūra</h2>
+            
+            <div class="concept-box">
+                <h3>Galvenie moduļi</h3>
+                <ul>
+                    <li><strong>Platform Data Management:</strong> Scratch, MakeCode, Tynker datu objekti</li>
+                    <li><strong>Event Listeners:</strong> Centralizēta event handling sistēma</li>
+                    <li><strong>Dark Mode:</strong> localStorage preference saglabāšana</li>
+                    <li><strong>Modal System:</strong> Dinamiska platform detaļu attēlošana</li>
+                    <li><strong>Form Validation:</strong> Real-time validācija ar regex pārbaudēm</li>
+                    <li><strong>News Dashboard:</strong> API integrācija ar error handling</li>
+                </ul>
+            </div>
+
+            <div class="concept-box">
+                <h3>Asinhronās operācijas</h3>
+                <ul>
+                    <li><strong>async/await sintakse:</strong> Modernā promise handling</li>
+                    <li><strong>fetch() API:</strong> HTTP requests uz NewsAPI</li>
+                    <li><strong>Error handling:</strong> try-catch bloki ar user-friendly ziņojumiem</li>
+                    <li><strong>Loading states:</strong> Spinner un status indikatori</li>
+                    <li><strong>Response validation:</strong> HTTP status un JSON parsing pārbaudes</li>
+                </ul>
+            </div>
+
+            <div class="concept-box">
+                <h3>LocalStorage izmantošana</h3>
+                <ul>
+                    <li><strong>Dark Mode preference:</strong> Boolean vērtība (darkMode: true/false)</li>
+                    <li><strong>Search History:</strong> JSON array ar pēdējām 5 meklēšanām</li>
+                    <li><strong>Data persistence:</strong> Automātiska saglabāšana pēc katras izmaiņas</li>
+                    <li><strong>History management:</strong> FIFO princips ar MAX_HISTORY = 5</li>
+                </ul>
+            </div>
+        </section>
+
+        <!-- Performance Optimization -->
+        <section class="content-section">
+            <h2>🚀 Veiktspējas optimizācija</h2>
+            
+            <div class="features-grid">
+                <div class="feature-item">
+                    <span class="feature-icon">⚡</span>
+                    <h4>CSS Optimizācija</h4>
+                    <p>CSS variables samazina koda atkārtošanos, transition: all 0.3s ease unificē animācijas</p>
+                </div>
+                <div class="feature-item">
+                    <span class="feature-icon">📦</span>
+                    <h4>Lazy Loading</h4>
+                    <p>Ziņu kartes ģenerējas tikai pēc meklēšanas, nevis lapas ielādē</p>
+                </div>
+                <div class="feature-item">
+                    <span class="feature-icon">🎯</span>
+                    <h4>Event Delegation</h4>
+                    <p>Viens listener vairākiem elementiem, samazina memory footprint</p>
+                </div>
+                <div class="feature-item">
+                    <span class="feature-icon">💾</span>
+                    <h4>Caching Strategy</h4>
+                    <p>LocalStorage saglabā biežāk izmantotos datus (preferences, history)</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- Code Quality -->
+        <section class="content-section">
+            <h2>📋 Koda kvalitāte un standarti</h2>
+            
+            <div class="concept-box">
+                <h3>Naming Conventions</h3>
+                <ul>
+                    <li><strong>JavaScript:</strong> camelCase funkcijām un mainīgajiem</li>
+                    <li><strong>CSS:</strong> kebab-case klasēm un ID</li>
+                    <li><strong>Constants:</strong> UPPER_SNAKE_CASE (NEWS_API_KEY, MAX_HISTORY)</li>
+                    <li><strong>Semantic naming:</strong> Aprakstošie nosaukumi (handleContactFormSubmit)</li>
+                </ul>
+            </div>
+
+            <div class="concept-box">
+                <h3>Koda organizācija</h3>
+                <ul>
+                    <li><strong>Separation of Concerns:</strong> HTML struktūra, CSS stils, JS loģika atsevišķos failos</li>
+                    <li><strong>DRY princips:</strong> Funkciju reuse, CSS variables</li>
+                    <li><strong>Modular Functions:</strong> Katra funkcija veic vienu konkrētu uzdevumu</li>
+                    <li><strong>Comments:</strong> Sektoru atzīmēšana ar ===== separatoriem</li>
+                </ul>
+            </div>
+
+            <div class="concept-box">
+                <h3>Error Handling stratēģija</h3>
+                <ul>
+                    <li><strong>Null checks:</strong> if (!element) return; pirms DOM manipulācijas</li>
+                    <li><strong>API errors:</strong> try-catch ar lietotājam saprotamiem ziņojumiem latviešu valodā</li>
+                    <li><strong>Form validation:</strong> Real-time feedback ar error-message span elementi</li>
+                    <li><strong>Graceful degradation:</strong> Funkcionalitāte saglabājas, ja API nav pieejams</li>
+                </ul>
+            </div>
+        </section>
+
+        <!-- Research Implementation -->
+        <section class="content-section">
+            <h2>🔬 Pētniecības implementācija</h2>
+            
+            <div class="concept-box">
+                <h3>Scratch ietekme</h3>
+                <ul>
+                    <li><strong>Zems ieejas slieksnis:</strong> Vienkārša, intuitīva saskarne</li>
+                    <li><strong>Vizuālais dizains:</strong> Košas krāsas (purple rainbow theme)</li>
+                    <li><strong>Card layout:</strong> Projektu/platformu prezentācija kartēs</li>
+                    <li><strong>Modal popups:</strong> Detalizēta informācija bez lapas maiņas</li>
+                </ul>
+            </div>
+
+            <div class="concept-box">
+                <h3>MakeCode ietekme</h3>
+                <ul>
+                    <li><strong>Hibrīdā pieeja:</strong> Vienkārša saskarne + advanced funkcijas (Dashboard)</li>
+                    <li><strong>Real-time feedback:</strong> Instant rezultāti (ziņu meklēšana)</li>
+                    <li><strong>Dokumentācija:</strong> Skaidra tehniskā informācija šajā lapā</li>
+                </ul>
+            </div>
+
+            <div class="concept-box">
+                <h3>Tynker ietekme</h3>
+                <ul>
+                    <li><strong>Strukturēts saturs:</strong> Skaidra navigācija un satura organizācija</li>
+                    <li><strong>Izglītojoša vērtība:</strong> Pētniecības rezultāti un secinājumi</li>
+                    <li><strong>Professional look:</strong> Akadēmiskā prezentācija ar RVT branding</li>
+                </ul>
+            </div>
+        </section>
+
+        <!-- Future Development -->
+        <section class="content-section">
+            <h2>🔮 Nākotnes attīstība</h2>
+            
+            <div class="concept-box">
+                <h3>Plānotās funkcijas</h3>
+                <div class="user-groups">
+                    <div class="user-group">
+                        <h4>🔐 Autentifikācija</h4>
+                        <ul>
+                            <li>Firebase Authentication</li>
+                            <li>OAuth (Google, GitHub)</li>
+                            <li>Lietotāju profili</li>
+                            <li>Session management</li>
+                        </ul>
+                    </div>
+                    <div class="user-group">
+                        <h4>💾 Backend</h4>
+                        <ul>
+                            <li>Node.js + Express server</li>
+                            <li>MongoDB database</li>
+                            <li>RESTful API</li>
+                            <li>Projektu saglabāšana</li>
+                        </ul>
+                    </div>
+                    <div class="user-group">
+                        <h4>🎮 Game Builder</h4>
+                        <ul>
+                            <li>Drag-and-drop redaktors</li>
+                            <li>Bloku programmēšana</li>
+                            <li>Real-time preview</li>
+                            <li>Export funkcionalitāte</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+
+            <div class="concept-box">
+                <h3>Tehnoloģiju roadmap</h3>
+                <ul>
+                    <li><strong>Phase 1:</strong> React.js frontend refactoring</li>
+                    <li><strong>Phase 2:</strong> Node.js backend implementācija</li>
+                    <li><strong>Phase 3:</strong> WebSocket real-time collaboration</li>
+                    <li><strong>Phase 4:</strong> AI integration (GPT API) mācību palīgam</li>
+                    <li><strong>Phase 5:</strong> Progressive Web App (PWA) funkcionalitāte</li>
+                </ul>
+            </div>
+        </section>
+
+    </main>
+
+    <!-- Footer -->
+    <footer>
+        <div class="container">
+            <p>&copy; 2025 Rīgas Valsts Tehnikums. Š. Tērmane - Programmēšanas tehniķis</p>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>

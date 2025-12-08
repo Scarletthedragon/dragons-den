@@ -1,0 +1,162 @@
+<!DOCTYPE html>
+<html lang="lv">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Kontakti - Dragons Den</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <!-- Dark Mode Toggle -->
+    <button id="darkModeToggle" class="dark-mode-toggle">🌙</button>
+
+    <!-- Header -->
+    <header>
+        <div class="container">
+            <h1 class="logo">🐉 Dragons Den</h1>
+            <nav>
+                <div class="hamburger" id="hamburger">
+                    <span></span>
+                    <span></span>
+                    <span></span>
+                </div>
+                <ul class="nav-menu" id="navMenu">
+                    <li><a href="index.html">Sākums</a></li>
+                    <li><a href="about.html">Par mums</a></li>
+                    <li><a href="technical.html">Tehniskie dati</a></li>
+                    <li><a href="contact.html">Kontakti</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <!-- Main Content -->
+    <main class="container">
+        <!-- Hero Section -->
+        <section class="hero">
+            <h1>📧 Sazinieties ar mums</h1>
+            <p>Mums ir svarīga jūsu atgriezeniskā saite! Lūdzu, aizpildiet zemāk esošo formu, un mēs ar jums sazināsimies pēc iespējas ātrāk.</p>
+        </section>
+
+        <!-- Contact Form Section -->
+        <section class="contact-section">
+            <h2>Sūtīt ziņojumu</h2>
+            <form id="contactForm" class="contact-form">
+                <div class="form-group">
+                    <label for="name">Vārds:</label>
+                    <input type="text" id="name" name="name" required>
+                    <span class="error-message" id="nameError"></span>
+                </div>
+                <div class="form-group">
+                    <label for="email">E-pasts:</label>
+                    <input type="email" id="email" name="email" required>
+                    <span class="error-message" id="emailError"></span>
+                </div>
+                <div class="form-group">
+                    <label for="subject">Temats:</label>
+                    <input type="text" id="subject" name="subject" required>
+                    <span class="error-message" id="subjectError"></span>
+                </div>
+                <div class="form-group">
+                    <label for="message">Ziņojums:</label>
+                    <textarea id="message" name="message" rows="8" required></textarea>
+                    <span class="error-message" id="messageError"></span>
+                </div>
+                <button type="submit" class="submit-btn">Nosūtīt</button>
+                <div class="success-message" id="successMessage"></div>
+            </form>
+        </section>
+
+        <!-- Contact Info Section -->
+        <section class="content-section">
+            <h2>Kontaktinformācija</h2>
+            
+            <div class="features-grid">
+                <div class="feature-item">
+                    <span class="feature-icon">🏫</span>
+                    <h4>Izglītības iestāde</h4>
+                    <p>Rīgas Valsts Tehnikums<br>Datorikas nodaļa</p>
+                </div>
+                <div class="feature-item">
+                    <span class="feature-icon">👨‍🎓</span>
+                    <h4>Audzēknis</h4>
+                    <p>Š. Tērmane<br>Programmēšanas tehniķis</p>
+                </div>
+                <div class="feature-item">
+                    <span class="feature-icon">📅</span>
+                    <h4>Projekta gads</h4>
+                    <p>2025<br>Referāta darbs</p>
+                </div>
+                <div class="feature-item">
+                    <span class="feature-icon">🌐</span>
+                    <h4>GitHub</h4>
+                    <p><a href="https://github.com/Scarletthedragon/dragons-den" target="_blank" style="color: var(--primary-color);">dragons-den</a></p>
+                </div>
+            </div>
+        </section>
+
+        <!-- FAQ Section -->
+        <section class="content-section">
+            <h2>❓ Biežāk uzdotie jautājumi</h2>
+            
+            <div class="concept-box">
+                <h3>Kas ir Dragons Den?</h3>
+                <p>Dragons Den ir izglītojošas izklaides spēļu mājaslapa, kas izstrādāta kā referāta darbs Rīgas Valsts Tehnikumā. Projekts demonstrē mūsdienīgas web tehnoloģijas un izglītības platformu analīzi.</p>
+            </div>
+
+            <div class="concept-box">
+                <h3>Kādas tehnoloģijas tiek izmantotas?</h3>
+                <p>Projekts izmanto HTML5, CSS3, JavaScript ES6+, NewsAPI integrāciju, localStorage, un ir publicēts uz GitHub Pages. Dizains ietver purple rainbow tēmu ar dinamiskiem gradientiem un animācijām.</p>
+            </div>
+
+            <div class="concept-box">
+                <h3>Vai varu izmantot šo projektu savām vajadzībām?</h3>
+                <p>Projekts ir izveidots akadēmiskiem mērķiem. Ja vēlaties izmantot kodu vai idejas, lūdzu, sazinieties ar mums, izmantojot kontaktformu augstāk.</p>
+            </div>
+
+            <div class="concept-box">
+                <h3>Kā varu dot atsauksmi?</h3>
+                <p>Mēs ļoti novērtējam jūsu atsauksmes! Lūdzu, aizpildiet kontaktformu augstāk vai atveriet Issue GitHub repozitorijā.</p>
+            </div>
+        </section>
+
+        <!-- Social Links -->
+        <section class="content-section">
+            <h2>🔗 Saites</h2>
+            <div class="concept-box">
+                <div class="features-grid">
+                    <div class="feature-item">
+                        <span class="feature-icon">🏠</span>
+                        <h4><a href="index.html" style="color: var(--primary-color); text-decoration: none;">Sākumlapa</a></h4>
+                        <p>Atgriezties uz galveno lapu</p>
+                    </div>
+                    <div class="feature-item">
+                        <span class="feature-icon">📖</span>
+                        <h4><a href="about.html" style="color: var(--primary-color); text-decoration: none;">Par mums</a></h4>
+                        <p>Uzzināt vairāk par projektu</p>
+                    </div>
+                    <div class="feature-item">
+                        <span class="feature-icon">📊</span>
+                        <h4><a href="index.html#dashboard" style="color: var(--primary-color); text-decoration: none;">Dashboard</a></h4>
+                        <p>Ziņu meklēšanas funkcija</p>
+                    </div>
+                    <div class="feature-item">
+                        <span class="feature-icon">🔬</span>
+                        <h4><a href="index.html#research" style="color: var(--primary-color); text-decoration: none;">Pētniecība</a></h4>
+                        <p>Platformu analīzes rezultāti</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- Footer -->
+    <footer>
+        <div class="container">
+            <p>&copy; 2025 Rīgas Valsts Tehnikums. Š. Tērmane - Programmēšanas tehniķis</p>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
